@@ -20,7 +20,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
 <p align="center">
-  <img src="img/about-me.img" alt="About Me" width="100%" />
+  <img src="img/about-me.svg" alt="About Me" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
