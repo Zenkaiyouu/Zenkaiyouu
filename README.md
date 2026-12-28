@@ -19,19 +19,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
-## 👨‍💻 About Me
-
-<table>
-  <tr>
-    <td>🎓 I'm a <b>Data Science</b> Student</td>
-  </tr>
-  <tr>
-    <td>💻 Currently learning <b>Python Machine Learning &amp; Deep Learning</b></td>
-  </tr>
-  <tr>
-    <td>🎨 I also enjoy <b>UI/UX Design</b></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="img/about-me.img" alt="About Me" width="100%" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
