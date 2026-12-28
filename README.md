@@ -1,7 +1,7 @@
 <!-- ============ HEADER (gelombang animasi) ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Hello%20Whatsup!%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20Student%20%7C%20ArtificialIntelligence%20Enthusiast&descSize=20&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Hello%20Whatsup!%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Science%20Student%20%7C%20Artificial%20Intelligence%20Enthusiast&descSize=20&descAlignY=60" width="100%" />
 
 <!-- ============ TEKS MENGETIK ============ -->
 <a href="https://git.io/typing-svg">
