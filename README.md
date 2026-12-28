@@ -89,15 +89,15 @@
 
 
 📊 GitHub Stats
+## 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adammarafE&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adammaraf&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adammaraf&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adammaraf&label=Profile%20Views&color=8E75B2&style=for-the-badge" />
 </p>
--->
 
 <!-- ============ FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
