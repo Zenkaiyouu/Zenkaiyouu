@@ -87,18 +87,15 @@
   <img src="https://img.shields.io/badge/AMD%20Radeon_RX_5500-ED1C24?style=for-the-badge&logo=amd&logoColor=white" />
 </p>
 
-<!--
-============ OPSIONAL (aktifkan setelah ganti USERNAME) ============
-Hapus tanda komentar di bawah dan ganti USERNAME dengan username GitHub kamu.
 
-## 📊 GitHub Stats
+📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adammarafE&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adammaraf&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=8E75B2&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=adammaraf&label=Profile%20Views&color=8E75B2&style=for-the-badge" />
 </p>
 -->
 
