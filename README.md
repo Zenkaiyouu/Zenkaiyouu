@@ -88,15 +88,6 @@
 </p>
 
 
-📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adammaraf&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adammaraf&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adammaraf&label=Profile%20Views&color=8E75B2&style=for-the-badge" />
-</p>
 
 <!-- ============ FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
