@@ -61,7 +61,6 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=figma,canva&theme=light" />
     <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  </a>
 </p>
 
 ### 🎧 Voice
